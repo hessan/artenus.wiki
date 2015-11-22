@@ -16,7 +16,7 @@ The `internal` package is meant for concrete implementations that are normally n
 
 Commenting is an important part of the code. Not only it helps documenting the framework for game developers, it also helps contributors to get a hang of what is going on. For this very reason, we need to keep comments consistent, and treat it as important as real code. This section describes Javadoc commenting rules.
 
-Some general rules apply to most cases:
+Some general rules apply almost everywhere:
 
 * Always capitalize the first letter of each sentence.
 * End the first sentence of each documentation with period, unless you are documenting a method argument.
@@ -85,4 +85,6 @@ Documentation for interfaces is a little more strict than classes. There are onl
 > Implemented by classes that handle events.
 
 > Handles events.
+
+## Constants
 
