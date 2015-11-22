@@ -8,6 +8,8 @@ Some general rules apply almost everywhere:
 * End the first sentence of each documentation with period, unless you are documenting a method argument.
 * Following sentences should also be punctuated correctly, but they can end with exclamation marks, too!
 * Document as many elements as you can. Packages, classes, and public and protected methods are absolute necessities.
+* Use the code Javadoc directive ({@code ...}) whenever you refer to code, a class name, a method name, etc. Also consider using {@link ...}.
+* There is no need to document overridden method, unless they change the behavior described in the base documentation, have a different meaning within the overridden context, or otherwise invalidate the documentation already provided.
 
 # Top-level items
 
@@ -135,17 +137,47 @@ For public and protected fields, start with a less generic verb, as they are doc
 
 # Constructors
 
-## Public constructors
+Always start the documentation for constructor with "Creates". You can then specify how the instance is actually created by the particular constructor. Below are some examples:
+
+**Correct:**
+
+> Creates a new instance of Artenus activity.
+
+> Creates a {@code RectangleShape} with given dimensions.
+
+> Creates a rectangle shape with given dimensions.
+
+**Incorrect:**
+
+> Constructs a new instance of Artenus activity.
+
+> Instantiates this rectangle shape.
 
 ## Protected constructors
 
+They can either be documented like other constructors, or with something more specific such as:
+
+> Called by sub-classes to ...
+
 ## Singleton constructors
+
+If a private constructor's only purpose is to prevent instantiation, specify this in its documentation. In fact, the documentation for such methods can only consist of one sentence:
+
+> Prevents external instantiation.
 
 # Methods
 
+Method documentation should also always start with a verb. The first sentence should be a complete description of what the method does. Examples are similar to those for ordinary classes, so we omit them here.
+
 ## Private methods
 
-## Public methods
+It is best to specify the context these methods are called in. The documentation, while following general standards followed above, can be loose as these methods are not documented to game developers. But provide enough information for contributors to understand what they do.
+
+## Abstract methods
+
+For abstract methods, provide enough documentation to help the user or contributor understand what they are used for and the context they are called in. Below is an example:
+
+> Initializes the game. Subclasses should implement this method and use it as an entry point to load textures and other resources into the framework.
 
 ## Getters and setters
 
