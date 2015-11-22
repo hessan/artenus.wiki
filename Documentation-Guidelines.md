@@ -117,9 +117,21 @@ Individual enum values are also considered constants, and documented as such. Ho
 
 # Fields
 
-## Private fields
+Like class documentation, field documentation starts with a verb. It follows almost the same rules as ordinary classes. For almost all private fields you can start with "Holds", followed by what the field actually holds, in English; do not repeat the field name here!
 
-## Public fields
+**Correct:**
+
+> Holds the vertical component of the point.
+
+> Represents the vertical component of the point.
+
+**Incorrect:**
+
+> Holds xCoord.
+
+> Horizontal component.
+
+For public and protected fields, start with a less generic verb, as they are documented for users of the framework. It is particularly recommended not to use the "Holds" pattern for them. Come up with a more comprehensive description.
 
 # Constructors
 
