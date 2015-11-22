@@ -11,13 +11,19 @@ Some general rules apply almost everywhere:
 * Use the code Javadoc directive ({@code ...}) whenever you refer to code, a class name, a method name, etc. Also consider using {@link ...}.
 * There is no need to document overridden method, unless they change the behavior described in the base documentation, have a different meaning within the overridden context, or otherwise invalidate the documentation already provided.
 
+# Packages
+
+Every package in the framework MUST contain the `package-info.java` file to document it. When documenting packages, always start with a verb. The first sentence must omit the subject, but following sentences should be written in normal English. Apart from the very first sentence in the first paragraph, use full English sentences. The more information you put here, the better the user understands the framework. Here is an example:
+
+> Contains the physics simulation framework. Using the classes and interfaces in this package, you can integrate 2-dimensional physics into the game.
+
 # Top-level items
 
 ## Concrete classes
 
 When documenting non-abstract classes, always add the `@author` directive to specify who actually wrote the class. This makes it more convenient for other developer to contact the person about the class if necessary.
 
-When documenting a non-abstract class, always start with a verb. The first sentence must omit the subject, but following sentences should be written in normal English. Below are a few examples:
+For a non-abstract class, always start with a verb. The first sentence must omit the subject, but following sentences should be written in normal English. Below are a few examples:
 
 **Correct:**
 
