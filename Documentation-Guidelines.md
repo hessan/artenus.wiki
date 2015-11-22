@@ -211,4 +211,10 @@ Singleton instance getter methods are also documented just like any other getter
 
 ## Arguments and return values
 
-Documentation for these elements should just be a single clause, and not a full sentence. It should just explain what they are in as few words as possible. Like any other documentation, the first letter should be capitalized. If you need to have more than one sentence for an argument, separate your sentences with semicolon (;) and not period. Also, do not capitalize the sentence after the semicolon. The same rules apply to checked exceptions of a method.
+Documentation for these elements should just be a single clause, and not a full sentence. It should just explain what they are in as few words as possible. Like any other documentation, the first letter should be capitalized. If you need to have more than one sentence for an argument, separate your sentences with semicolon (;) and not period. Also, do not capitalize the sentence after the semicolon.
+
+The only exception where you are allowed (and even advised) not to capitalize the sentence is when you reference a keyword. For example (for a boolean return value):
+
+> {@code true} if an element was removed as a result of this call, {@code false} otherwise
+
+The same rules apply to checked exceptions of a method.
