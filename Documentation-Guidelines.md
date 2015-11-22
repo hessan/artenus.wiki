@@ -7,6 +7,7 @@ Some general rules apply almost everywhere:
 * Always capitalize the first letter of each sentence.
 * End the first sentence of each documentation with period, unless you are documenting a method argument.
 * Following sentences should also be punctuated correctly, but they can end with exclamation marks, too!
+* Document as many elements as you can. Packages, classes, and public and protected methods are absolute necessities.
 
 # Top-level items
 
@@ -74,5 +75,68 @@ Documentation for interfaces is a little more strict than classes. There are onl
 
 > Handles events.
 
+## Enumerations
+
+Documentation for enums must always start with a noun that best represents their purpose. It can also start with an adjective directly followed by a noun. If your implementation always uses a default value if the user does not explicitly specify the enum, you should also include that in the documentation. Below are some good and bad examples:
+
+**Correct:**
+
+> Events that can happen during the stage's life-cycle.
+
+> Animation trend specifies how animation frames are repeated. The default is LOOP.
+
+**Incorrect:**
+
+> Provides event values.
+
+> Used by image animation to determine how animation frames are repeated.
+
 # Constants
 
+Like enumerations, constants in the framework are documented starting with a noun. However, the difference here is that this noun is singular as a constant represents only a single value. It is better to show this with examples:
+
+**Correct:**
+
+> Dialog result indicating the dialog is still active.
+
+> Animation trend that involves playing frames in a loop.
+
+**Incorrect:**
+
+> Represents an active dialog.
+
+Individual enum values are also considered constants, and documented as such. However, the first noun that appears in this case should refer to the enumeration itself, and not the value:
+
+**Correct:**
+
+> Animation trend that involves playing frames in a loop.
+
+**Incorrect:**
+
+> Loop animation trend.
+
+# Fields
+
+## Private fields
+
+## Public fields
+
+# Constructors
+
+## Public constructors
+
+## Protected constructors
+
+## Singleton constructors
+
+# Methods
+
+## Private methods
+
+## Public methods
+
+## Singleton instance methods
+
+## Getters and setters
+
+## Boolean getters
