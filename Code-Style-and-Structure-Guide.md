@@ -24,10 +24,9 @@ When documenting a non-abstract class, always start with a verb. The first sente
 
 **Correct:**
 
-Performs physical simulation in the framework. It handles everything related to physics.
+> Performs physical simulation in the framework. It handles everything related to physics.
 
 **Incorrect:**
 
-This class performs physical simulation in the framework.
-
-Physics simulator for the framework.
+> This class performs physical simulation in the framework.
+> Physics simulator for the framework.
