@@ -23,7 +23,7 @@ When documenting classes, always add the `@author` directive to specify who actu
 When documenting a non-abstract class, always start with a verb. The first sentence must omit the subject, but following sentences should be written in normal English. Below are a few examples:
 
 Correct:
-```Performs physical simulation in the framework. It handles everything related to physics.```
+<p style='color:red'>Performs physical simulation in the framework. It handles everything related to physics.</p>
 Incorrect:
 ```This class performs physical simulation in the framework.```
 ```Physics simulator for the framework.```
