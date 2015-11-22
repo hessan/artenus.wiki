@@ -117,7 +117,7 @@ Individual enum values are also considered constants, and documented as such. Ho
 
 # Fields
 
-Like class documentation, field documentation starts with a verb. It follows almost the same rules as ordinary classes. For almost all private fields you can start with "Holds", followed by what the field actually holds, in English; do not repeat the field name here!
+Like class documentation, field documentation starts with a verb. It follows almost the same rules as ordinary classes. For almost all private fields you can start with "Holds", followed by what the field actually holds, in English; do not repeat the field name here! As for boolean fields, the current framework documentation starts the sentence with "Indicates".
 
 **Correct:**
 
@@ -147,8 +147,26 @@ For public and protected fields, start with a less generic verb, as they are doc
 
 ## Public methods
 
-## Singleton instance methods
-
 ## Getters and setters
 
-## Boolean getters
+Setters should always start with "Sets", boolean getters (is...) should always start with "Indicates", and other getters should always start with "Gets". Below are some examples:
+
+**Correct:**
+
+> Gets the current dialog.
+
+> Sets the current dialog.
+
+> Indicates whether the dialog is visible.
+
+**Incorrect:**
+
+> Returns the current dialog.
+
+> Assigns a new dialog.
+
+> Gets a boolean indicating whether the dialog is visible.
+
+Singleton instance getter methods are also documented just like any other getter. For example:
+
+> Gets the currently running instance of {@code Artenus}.
